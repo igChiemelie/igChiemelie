@@ -28,6 +28,15 @@ Gitleaks pre-commit and in CI, njsscan and Semgrep for SAST, Retire.js for SCA, 
 - One pipeline, one place to see what should block a release and what should not
 - Full write-up: https://tinyurl.com/23q369zq
 
+## Private projects: Fin-mates (available on request)
+
+These projects are in a private GitHub organisation, so the code is not public. A walkthrough, architecture diagram, or read-only access can be shared on request.
+
+- **AWS Three-Tier with Terraform** - VPC with public and private subnets, load balancer, compute, and RDS MySQL, deployed with Terraform and S3 remote state. Stack: Terraform, AWS, VPC, RDS.
+- **Main Bank App Backend** - Java Spring Boot banking API with JWT authentication and MySQL, deployed with GitHub Actions and Kubernetes. Stack: Java, Spring Boot, JWT, MySQL, Docker, Kubernetes.
+- **Main Bank App Frontend** - React frontend for the banking app, deployed with GitHub Actions. Stack: JavaScript, React.
+- **Kubernetes Manifests** - Deployments, services, config maps, and secrets for the bank app on Kubernetes in AWS. Stack: Kubernetes, Docker, AWS.
+
 ## What I work with
 
 **Cloud and infrastructure:** AWS (EKS, EC2, IAM, VPC, S3, RDS, Route 53, CloudWatch), Terraform, Docker, Kubernetes, Helm, ArgoCD
@@ -38,10 +47,10 @@ Gitleaks pre-commit and in CI, njsscan and Semgrep for SAST, Retire.js for SCA, 
 
 ## Selected repos on this account
 
-- **microservices-demo** - Add a description and topics before pinning
-- **jenkins-shared-library** - Add a description and topics before pinning
-- **java-maven-app** - Add a description and topics before pinning
-- **docker-js-app** - Add a description and topics before pinning
+- **microservices-demo** - Microservices demo with Docker, Kubernetes and CI/CD
+- **jenkins-shared-library** - Reusable Jenkins shared library for standardised CI/CD pipelines
+- **java-maven-app** - Java Maven application with CI/CD pipeline
+- **docker-js-app** - Containerised JavaScript app with Docker
 - **vpn-server** - NAT traversal with OpenVPN and WireGuard on GitHub Actions
 - **my-portfolio** - Portfolio site
 
